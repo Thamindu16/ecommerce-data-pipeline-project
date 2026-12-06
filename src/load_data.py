@@ -8,7 +8,7 @@ load_dotenv()
 
 DB_USER = os.getenv("POSTGRES_USER", "postgres")
 DB_PASSWORD = os.getenv("POSTGRES_PASSWORD", "postgres")
-DB_HOST = "localhost"  # Connecting to Docker container from host PC
+DB_HOST = os.getenv("POSTGRES_HOST", "localhost")  # "localhost" from your PC, "postgres" inside Docker
 DB_PORT = os.getenv("POSTGRES_PORT", "5432")
 DB_NAME = os.getenv("POSTGRES_DB", "ecommerce_db")
 
